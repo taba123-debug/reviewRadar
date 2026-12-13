@@ -1,0 +1,6 @@
+# Frozen (finished, locked) paths. One per line, relative to the project root.
+# A folder path (ending in /) freezes everything inside it. Lines starting with # are ignored.
+# Claude cannot edit these. To unfreeze, delete the line yourself.
+# Example:
+# lib/olostep.ts
+# app/api/analyze/
